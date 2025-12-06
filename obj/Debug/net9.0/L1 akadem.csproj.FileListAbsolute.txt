@@ -1,0 +1,14 @@
+C:\Users\ADmin\Desktop\L1 akadem\bin\Debug\net9.0\L1 akadem.exe
+C:\Users\ADmin\Desktop\L1 akadem\bin\Debug\net9.0\L1 akadem.deps.json
+C:\Users\ADmin\Desktop\L1 akadem\bin\Debug\net9.0\L1 akadem.runtimeconfig.json
+C:\Users\ADmin\Desktop\L1 akadem\bin\Debug\net9.0\L1 akadem.dll
+C:\Users\ADmin\Desktop\L1 akadem\bin\Debug\net9.0\L1 akadem.pdb
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.AssemblyInfoInputs.cache
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.AssemblyInfo.cs
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.csproj.CoreCompileInputs.cache
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.dll
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\refint\L1 akadem.dll
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.pdb
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\L1 akadem.genruntimeconfig.cache
+C:\Users\ADmin\Desktop\L1 akadem\obj\Debug\net9.0\ref\L1 akadem.dll
